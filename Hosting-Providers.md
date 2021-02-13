@@ -1,5 +1,5 @@
 ## Working Hosting Providers
-* Creeperhost
-* FreeMC.host
+* [Creeperhost] (https://creeperhost.net)
+* [FreeMC.host] (https://freemc.host)
 ## Not working Hosting Providers
 * Apex Hosting
